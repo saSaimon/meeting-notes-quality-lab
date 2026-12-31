@@ -1,0 +1,38 @@
+[
+  {
+    "id":"HELD-01",
+    "title":"fictional library rehearsal",
+    "utterances":[
+      {"at":"00:10","speaker":"Cleo","text":"The library rehearsal will stay internal."},
+      {"at":"00:42","speaker":"Hugo","text":"The room booking is not confirmed."},
+      {"at":"01:30","speaker":"Hugo","text":"I will Verify room availability by 2027-02-03."},
+      {"at":"02:10","speaker":"Juno","text":"I will Draft the rehearsal plan by 2027-02-04."},
+      {"at":"02:55","speaker":"Cleo","text":"Do not announce the event publicly."}
+    ],
+    "gold":{"summary":[{"id":"F1","claim":"The library rehearsal will stay internal.","speaker":"Cleo","at":"00:10"},{"id":"F2","claim":"The room booking is not confirmed.","speaker":"Hugo","at":"00:42"},{"id":"F3","claim":"Do not announce the event publicly.","speaker":"Cleo","at":"02:55"}],"actions":[{"id":"A1","owner":"Hugo","action":"Verify room availability","due":"2027-02-03","speaker":"Hugo","at":"01:30"},{"id":"A2","owner":"Juno","action":"Draft the rehearsal plan","due":"2027-02-04","speaker":"Juno","at":"02:10"}]}
+  },
+  {
+    "id":"HELD-02",
+    "title":"fictional training portal",
+    "utterances":[
+      {"at":"00:05","speaker":"Milo","text":"The training portal will use test accounts only."},
+      {"at":"00:40","speaker":"Iris","text":"The password reset scenario is unresolved."},
+      {"at":"01:25","speaker":"Iris","text":"I will Retest password reset by 2027-02-07."},
+      {"at":"02:02","speaker":"Nia","text":"I will Write the onboarding guide by 2027-02-08."},
+      {"at":"03:11","speaker":"Milo","text":"No real accounts were approved."}
+    ],
+    "gold":{"summary":[{"id":"F1","claim":"The training portal will use test accounts only.","speaker":"Milo","at":"00:05"},{"id":"F2","claim":"The password reset scenario is unresolved.","speaker":"Iris","at":"00:40"},{"id":"F3","claim":"No real accounts were approved.","speaker":"Milo","at":"03:11"}],"actions":[{"id":"A1","owner":"Iris","action":"Retest password reset","due":"2027-02-07","speaker":"Iris","at":"01:25"},{"id":"A2","owner":"Nia","action":"Write the onboarding guide","due":"2027-02-08","speaker":"Nia","at":"02:02"}]}
+  },
+  {
+    "id":"HELD-03",
+    "title":"fictional solar project workshop",
+    "utterances":[
+      {"at":"00:20","speaker":"Ola","text":"The workshop will compare two fictional layouts."},
+      {"at":"00:57","speaker":"Theo","text":"The cost estimate has not been verified."},
+      {"at":"01:43","speaker":"Theo","text":"I will Review the cost assumptions by 2027-02-11."},
+      {"at":"02:26","speaker":"Vera","text":"I will Prepare the layout comparison by 2027-02-12."},
+      {"at":"03:35","speaker":"Ola","text":"No equipment purchase was authorized."}
+    ],
+    "gold":{"summary":[{"id":"F1","claim":"The workshop will compare two fictional layouts.","speaker":"Ola","at":"00:20"},{"id":"F2","claim":"The cost estimate has not been verified.","speaker":"Theo","at":"00:57"},{"id":"F3","claim":"No equipment purchase was authorized.","speaker":"Ola","at":"03:35"}],"actions":[{"id":"A1","owner":"Theo","action":"Review the cost assumptions","due":"2027-02-11","speaker":"Theo","at":"01:43"},{"id":"A2","owner":"Vera","action":"Prepare the layout comparison","due":"2027-02-12","speaker":"Vera","at":"02:26"}]}
+  }
+]
